@@ -2,33 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://studioshift.eu/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studioshift.eu/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://studioshift.eu/nl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studioshift.eu/"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://studioshift.eu/nl/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studioshift.eu/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://studioshift.eu/nl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studioshift.eu/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://studioshift.eu/freelancers.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studioshift.eu/freelancers.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://studioshift.eu/nl/freelancers.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studioshift.eu/freelancers.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://studioshift.eu/nl/freelancers.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studioshift.eu/freelancers.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://studioshift.eu/nl/freelancers.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studioshift.eu/freelancers.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

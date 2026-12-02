@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE = "https://studioshift.eu"
+DUTCH_LIVE = False  # flip to True to publish the Dutch pages, the EN/NL switch, hreflang, nl/llms.txt and sitemap alternates
 HOLD_BIOS = False  # bios are real now; set True to hide the bio popups on live pages again
 
 
@@ -231,16 +232,24 @@ def seo_block(kind, lang, C, staging):
         f"<title>{e(title)}</title>",
         f'<meta name="description" content="{e(desc)}">',
         f'<link rel="canonical" href="{url}">',
-        f'<link rel="alternate" hreflang="en" href="{SITE + PATHS[kind]["en"]}">',
-        f'<link rel="alternate" hreflang="nl" href="{SITE + PATHS[kind]["nl"]}">',
-        f'<link rel="alternate" hreflang="x-default" href="{SITE + PATHS[kind]["en"]}">',
+    ]
+    if staging or DUTCH_LIVE:
+        lines += [
+            f'<link rel="alternate" hreflang="en" href="{SITE + PATHS[kind]["en"]}">',
+            f'<link rel="alternate" hreflang="nl" href="{SITE + PATHS[kind]["nl"]}">',
+            f'<link rel="alternate" hreflang="x-default" href="{SITE + PATHS[kind]["en"]}">',
+        ]
+    lines += [
         '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="Studio SHIFT">',
         f'<meta property="og:title" content="{e(title)}">',
         f'<meta property="og:description" content="{e(desc)}">',
         f'<meta property="og:url" content="{url}">',
         f'<meta property="og:locale" content="{t["locale"]}">',
-        f'<meta property="og:locale:alternate" content="{TXT[other]["locale"]}">',
+    ]
+    if staging or DUTCH_LIVE:
+        lines.append(f'<meta property="og:locale:alternate" content="{TXT[other]["locale"]}">')
+    lines += [
         f'<meta property="og:image" content="{SITE}/og-image.png">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
@@ -270,6 +279,9 @@ def apply_seo(page, kind, lang, C, staging):
 
 # ── 4. language switch, Dutch page, staging/live links ──
 def lang_switch(page, kind, lang, staging):
+    if not staging and not DUTCH_LIVE:
+        page = re.sub(r'\n?[ \t]*<li class="lang-switch" data-lang-switch>.*?</li>', "", page, flags=re.S)
+        return re.sub(r'\n?[ \t]*<div class="lang-switch-mobile" data-lang-switch>.*?</div>', "", page, flags=re.S)
     paths = STAGING_PATHS if staging else PATHS
     en, nl = paths[kind]["en"], paths[kind]["nl"]
     if lang == "en":
@@ -328,7 +340,7 @@ def llms(C, lang):
     other = "nl" if lang == "en" else "en"
     L += [f"## {t['h_pages']}", "", f"- [{t['home']}]({base}/): {t['p_home']}",
           f"- [{t['fl']}]({base}/freelancers.html): {t['p_fl']}",
-          f"- [{t['p_other']}]({SITE + PATHS['index'][other]})", "",
+          *([f"- [{t['p_other']}]({SITE + PATHS['index'][other]})"] if DUTCH_LIVE else []), "",
           f"## {t['h_contact']}", "", "- hello@studioshift.eu", f"- {t['city']}",
           "- LinkedIn: https://www.linkedin.com/company/studio-shift-eu/"]
     return "\n".join(L) + "\n"
@@ -340,7 +352,9 @@ def sitemap():
         alts = "".join(
             f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE + PATHS[kind][l]}"/>' for l in ("en", "nl")
         ) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE + PATHS[kind]["en"]}"/>'
-        for lang in ("en", "nl"):
+        if not DUTCH_LIVE:
+            alts = ""
+        for lang in (("en", "nl") if DUTCH_LIVE else ("en",)):
             rows.append(f"  <url>\n    <loc>{SITE + PATHS[kind][lang]}</loc>{alts}\n"
                         f"    <changefreq>monthly</changefreq>\n    <priority>{prio}</priority>\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -380,13 +394,14 @@ if __name__ == "__main__":
             page = apply_seo(page, kind, lang, C, staging=True)
             page = stagify(lang_switch(page, kind, lang, staging=True))
             (ROOT / OUT_STAGING[kind][lang]).write_text(add_versions(page))
-            if publish:
+            if publish and (lang == "en" or DUTCH_LIVE):
                 live = make_live(page)
                 live = apply_seo(live, kind, lang, C, staging=False)
                 live = unstagify(lang_switch(live, kind, lang, staging=False))
                 (ROOT / OUT_LIVE[kind][lang]).write_text(add_versions(live))
     if publish:   # these list the Dutch URLs, so they only change when the Dutch pages go live
         (ROOT / "llms.txt").write_text(llms(CONTENT_BY_LANG["en"], "en"))
-        (ROOT / "nl" / "llms.txt").write_text(llms(CONTENT_BY_LANG["nl"], "nl"))
+        if DUTCH_LIVE:
+            (ROOT / "nl" / "llms.txt").write_text(llms(CONTENT_BY_LANG["nl"], "nl"))
         (ROOT / "sitemap.xml").write_text(sitemap())
     print("built staging pages (en + nl)" + (" and live pages" if publish else ""))
