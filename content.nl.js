@@ -98,7 +98,7 @@ Object.assign(CONTENT, {
   specialist1_skills: ["Circulariteit", "Hergebruik"],
   specialist1_loc: "Barcelona, Spanje",
   specialist1_shift: "Van beleid naar praktijk.",
-  specialist1_bio: "Specialist in hergebruik en circulaire economie met 10+ jaar ervaring, van het Environment Department van San Francisco tot consultancy en non-profits. Daniella helpt universiteiten, zorgstelsels en gemeenten om herbruikbaar servies en zero-waste-programma's te ontwerpen en uit te rollen, van beleid tot MiZA/TRUE-certificeringsaudits, als brug tussen de Amerikaanse en Europese praktijk.",
+  specialist1_bio: "Specialist in hergebruik en circulaire economie met 10+ jaar ervaring, van het Environment Department van San Francisco tot consultancy en non-profits. Daniella ontwerpt en rolt herbruikbaar servies en zero-waste-programma's uit, waaronder Zero Waste Action Plans voor Berkeley, Washington DC, Hennepin County en Worcester, tot en met MiZA/TRUE-certificeringsaudits.",
   specialist2_skills: ["Hernieuwbare energie"],
   specialist2_shift: "Van transitie naar energie die blijft.",
   specialist2_bio: "Adviseur hernieuwbare energie met ruim tien jaar internationale ervaring in onshore wind, off-grid zonne-energie en klimaatbestendigheid, van Nederlands windbeleid tot wereldwijde voedselzekerheidsprojecten. Maarten vertaalt complexe energietransities naar praktische oplossingen en helpt organisaties schone energiesystemen te realiseren die blijven werken.",
@@ -123,7 +123,7 @@ Object.assign(CONTENT, {
   specialist8_bio: "Circulair conceptontwerper opgeleid in Delft die lineaire productmodellen omzet in regeneratieve, toekomstbestendige oplossingen. Marilise combineert een achtergrond in Industrial Design Engineering aan de TU Delft met praktijkervaring in het inbedden van circulariteit bij Zeeman, en verbindt creatieve strategie met praktische uitvoering om grootschalige retail en organisaties te helpen afval weg te ontwerpen.",
   specialist9_skills: ["EPR", "Stakeholderbetrokkenheid", "PPWR"],
   specialist9_shift: "Van plasticvervuiling naar systeemverandering.",
-  specialist9_bio: "Strateeg circulaire economie en mariene natuurbescherming met tien jaar wereldwijde ervaring in het aanjagen van systeemverandering. Emilie werkt op het snijvlak van beleid, onderzoek en collectieve actie met gemeenschappen, ngo's en bedrijven, en helpt organisaties plasticvervuiling aan te pakken, aan te sluiten op circulair beleid en strategieën te bouwen die de grenzen van de planeet respecteren.",
+  specialist9_bio: "Strateeg circulaire economie en mariene natuurbescherming met tien jaar wereldwijde ervaring in het aanjagen van systeemverandering. Emilie werkt op het snijvlak van beleid, onderzoek en collectieve actie, van nationale plasticactieplannen voor Cambodja en Panama met het World Economic Forum tot plastic- en verpakkingsstrategieën voor internationale food- en brillenmerken.",
 
   poolcard1_title: "Zorgvuldig geselecteerde specialisten",
   poolcard1_desc:  "Elke freelancer in ons netwerk is persoonlijk geselecteerd, op praktijkervaring en niet alleen op diploma's. We weten wie we erbij halen en waarom die persoon past bij jouw project.",

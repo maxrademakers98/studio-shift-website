@@ -107,7 +107,7 @@ const CONTENT = {
   specialist1_skills: ["Circularity", "Reuse"],
   specialist1_loc: "Barcelona, Spain",
   specialist1_shift: "Policy into practice.",
-  specialist1_bio: "Reuse and circular economy specialist with 10+ years, from San Francisco's Environment Department to consulting and nonprofits. Daniella helps universities, healthcare systems and municipalities design and roll out reusable foodware and zero waste programmes, from policy to MiZA/TRUE certification audits, bridging US and EU practice.",
+  specialist1_bio: "Reuse and circular economy specialist with 10+ years, from San Francisco's Environment Department to consulting and nonprofits. Daniella designs and rolls out reusable foodware and zero waste programmes, including Zero Waste Action Plans for Berkeley, Washington DC, Hennepin County and Worcester, through to MiZA/TRUE certification audits.",
 
   specialist2_name: "Maarten",
   specialist2_skills: ["Renewable Energy"],
@@ -148,7 +148,7 @@ const CONTENT = {
   specialist9_name: "Emilie",
   specialist9_skills: ["EPR", "Stakeholder Engagement", "PPWR"],
   specialist9_shift: "Plastic pollution into systemic change.",
-  specialist9_bio: "Circular economy and marine conservation strategist with a decade of global experience driving systemic change. Emilie works across policy, research and collective action with communities, NGOs and businesses, helping organisations tackle plastic pollution, align with circular policies and build strategies that respect planetary limits.",
+  specialist9_bio: "Circular economy and marine conservation strategist with a decade of global experience driving systemic change. Emilie works across policy, research and collective action, from national plastic action plans for Cambodia and Panama with the World Economic Forum to plastic and packaging strategies for global food and eyewear brands.",
 
   poolcard1_title: "Curated specialists",
   poolcard1_desc:  "Every freelancer in our network is hand-picked, vetted for real-world experience, not just credentials. We know who we're bringing in, and why they're the right fit for your project.",
