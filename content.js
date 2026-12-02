@@ -120,9 +120,13 @@ const CONTENT = {
 
   specialist4_name: "Jordan",
   specialist4_skills: ["Reuse Researcher"],
+  specialist4_shift: "Circular ideas into fair practice.",
+  specialist4_bio: "Sustainability researcher and transition specialist who makes the shift to a circular, low-carbon economy both practical and fair. Jordan brings expertise in community-led energy transitions, repair culture and circular housing across Europe, helping organisations and communities design systemic solutions that let people thrive within planetary boundaries.",
 
   specialist5_name: "Barend",
   specialist5_skills: ["Circular Design"],
+  specialist5_shift: "Engineering into impact.",
+  specialist5_bio: "Delft-trained design engineer who bridges human-centred design with smart technical execution. Barend brings an Industrial Design Engineering background from TU Delft and hands-on experience in high-tech systems, circular innovation and parametric automation, turning complex engineering and sustainability challenges into scalable, real-world solutions.",
 
   specialist6_name: "Digna",
   specialist6_skills: ["Human Rights", "CSRD"],
@@ -136,9 +140,13 @@ const CONTENT = {
 
   specialist8_name: "Marilise",
   specialist8_skills: ["Circular Design", "Supply Chain Transparency"],
+  specialist8_shift: "Linear into regenerative.",
+  specialist8_bio: "Delft-trained circular concept designer who turns linear product models into regenerative, future-proof solutions. Marilise combines an Industrial Design Engineering background from TU Delft with hands-on experience embedding circularity at Zeeman, bridging creative strategy and practical execution to help large-scale retail and organisations design out waste.",
 
   specialist9_name: "Emilie",
   specialist9_skills: ["EPR", "Stakeholder Engagement", "PPWR"],
+  specialist9_shift: "Plastic pollution into systemic change.",
+  specialist9_bio: "Circular economy and marine conservation strategist with a decade of global experience driving systemic change. Emilie works across policy, research and collective action with communities, NGOs and businesses, helping organisations tackle plastic pollution, align with circular policies and build strategies that respect planetary limits.",
 
   poolcard1_title: "Curated specialists",
   poolcard1_desc:  "Every freelancer in our network is hand-picked, vetted for real-world experience, not just credentials. We know who we're bringing in, and why they're the right fit for your project.",
