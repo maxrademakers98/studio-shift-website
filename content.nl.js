@@ -21,7 +21,6 @@ Object.assign(CONTENT, {
   ],
 
   // ── HERO RECHTS ───────────────────────────────────
-  dna_h2:          "Minder praten, meer <em>SHIFT</em>",
   dna_sub:         "Duurzaamheid is geen bijzaak meer. Regelgeving wordt strenger, toeleveringsketens staan onder een vergrootglas en impactclaims worden ter discussie gesteld. Wij helpen organisaties om duurzame oplossingen in de kern van hun bedrijfsvoering te verankeren.",
   dna_item1_title: "Ontwerp dat echt iets oplevert",
   dna_item1_desc:  "We vertalen duurzaamheidsambities naar tastbare producten en processen.",
@@ -128,7 +127,6 @@ Object.assign(CONTENT, {
   contact_location: "Amsterdam, Nederland",
 
   // ── INTERFACE ─────────────────────────────────────
-  ui_logo_pre:        "Minder praten, meer",
   ui_nav_what:        "Wat we doen",
   ui_nav_how:         "Hoe we werken",
   ui_nav_team:        "Ontmoet het team",

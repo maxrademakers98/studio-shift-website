@@ -160,7 +160,7 @@ TXT = {
         p_home="services, team, specialists, FAQ, contact", p_fl="how specialists join the network", p_other="Dutch version",
         city="Amsterdam, Netherlands", home="Home", fl="For freelancers"),
     "nl": dict(
-        locale="nl_NL", slogan="Minder praten, meer SHIFT", offers="Wat we doen",
+        locale="nl_NL", slogan="Less talk, more SHIFT", offers="Wat we doen",
         title="Studio SHIFT | Duurzaamheidsstudio in Amsterdam: CSRD, PPWR, toeleveringsketen, circulair ontwerp",
         desc=("Studio SHIFT is een duurzaamheidsstudio in Amsterdam. Teams onder senior leiding en een zorgvuldig samengesteld "
               "netwerk van 25+ specialisten maken van strategie, Europese regelgeving (CSRD, CSDDD, PPWR) en ambities in de "
