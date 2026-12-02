@@ -122,6 +122,7 @@ Object.assign(CONTENT, {
   specialist8_shift: "Van lineair naar regeneratief.",
   specialist8_bio: "Circulair conceptontwerper opgeleid in Delft die lineaire productmodellen omzet in regeneratieve, toekomstbestendige oplossingen. Marilise combineert een achtergrond in Industrial Design Engineering aan de TU Delft met praktijkervaring in het inbedden van circulariteit bij Zeeman, en verbindt creatieve strategie met praktische uitvoering om grootschalige retail en organisaties te helpen afval weg te ontwerpen.",
   specialist9_skills: ["EPR", "Stakeholderbetrokkenheid", "PPWR"],
+  specialist9_loc: "Bologna, Italië",
   specialist9_shift: "Van plasticvervuiling naar systeemverandering.",
   specialist9_bio: "Strateeg circulaire economie en mariene natuurbescherming met tien jaar wereldwijde ervaring in het aanjagen van systeemverandering. Emilie werkt op het snijvlak van beleid, onderzoek en collectieve actie, van nationale plasticactieplannen voor Cambodja en Panama met het World Economic Forum tot plastic- en verpakkingsstrategieën voor internationale food- en brillenmerken.",
 

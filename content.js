@@ -147,6 +147,7 @@ const CONTENT = {
 
   specialist9_name: "Emilie",
   specialist9_skills: ["EPR", "Stakeholder Engagement", "PPWR"],
+  specialist9_loc: "Bologna, Italy",
   specialist9_shift: "Plastic pollution into systemic change.",
   specialist9_bio: "Circular economy and marine conservation strategist with a decade of global experience driving systemic change. Emilie works across policy, research and collective action, from national plastic action plans for Cambodia and Panama with the World Economic Forum to plastic and packaging strategies for global food and eyewear brands.",
 
