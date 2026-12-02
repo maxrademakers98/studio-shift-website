@@ -105,39 +105,40 @@ const CONTENT = {
 
   specialist1_name: "Daniella",
   specialist1_skills: ["Circularity", "Reuse"],
-  specialist1_bio: "PLACEHOLDER: two or three sentences on Daniella's background, the kind of projects Daniella has worked on, and what Daniella brings to a SHIFT team.",
+  specialist1_shift: "Policy into practice.",
+  specialist1_bio: "Reuse and circular economy specialist with 10+ years, from San Francisco's Environment Department to consulting and nonprofits. Daniella helps universities, healthcare systems and municipalities design and roll out reusable foodware and zero waste programmes, from policy to MiZA/TRUE certification audits. Based in Barcelona, bridging US and EU practice.",
 
   specialist2_name: "Maarten",
   specialist2_skills: ["Renewable Energy"],
-  specialist2_bio: "PLACEHOLDER: two or three sentences on Maarten's background, the kind of projects Maarten has worked on, and what Maarten brings to a SHIFT team.",
+  specialist2_shift: "Transition into power that lasts.",
+  specialist2_bio: "Renewable energy advisor with over a decade of international experience across onshore wind, off-grid solar and climate resilience, from Dutch wind policy to global food security initiatives. Maarten turns complex energy transitions into practical solutions, helping organisations implement clean energy systems that last.",
 
   specialist3_name: "Pijke",
   specialist3_skills: ["Circular Design"],
-  specialist3_bio: "PLACEHOLDER: two or three sentences on Pijke's background, the kind of projects Pijke has worked on, and what Pijke brings to a SHIFT team.",
+  specialist3_shift: "Complexity into human solutions.",
+  specialist3_bio: "Delft-trained industrial and systems designer (Integrated Product Design, TU Delft) who turns complex social and sustainability challenges into practical, human-centred solutions. Pijke combines deep qualitative research and systems thinking with tangible product-service design, driving change across energy transition, education and behaviour.",
 
   specialist4_name: "Jordan",
   specialist4_skills: ["Reuse Researcher"],
-  specialist4_bio: "PLACEHOLDER: two or three sentences on Jordan's background, the kind of projects Jordan has worked on, and what Jordan brings to a SHIFT team.",
 
   specialist5_name: "Barend",
   specialist5_skills: ["Circular Design"],
-  specialist5_bio: "PLACEHOLDER: two or three sentences on Barend's background, the kind of projects Barend has worked on, and what Barend brings to a SHIFT team.",
 
   specialist6_name: "Digna",
   specialist6_skills: ["Human Rights", "CSRD"],
-  specialist6_bio: "PLACEHOLDER: two or three sentences on Digna's background, the kind of projects Digna has worked on, and what Digna brings to a SHIFT team.",
+  specialist6_shift: "Compliance into human impact.",
+  specialist6_bio: "Anthropologist and ESG consultant who makes corporate sustainability deeply human. Digna brings fieldwork across global communities and deep expertise in European sustainability standards, putting the voices of people on the ground into ESG strategy and reporting, so organisations move beyond compliance to real, root-cause impact.",
 
   specialist7_name: "Casper",
   specialist7_skills: ["Packaging", "PPWR"],
-  specialist7_bio: "PLACEHOLDER: two or three sentences on Casper's background, the kind of projects Casper has worked on, and what Casper brings to a SHIFT team.",
+  specialist7_shift: "Sketch into shelf.",
+  specialist7_bio: "Hardware engineer specialising in circular and reusable packaging systems. Casper works with brands like REWE, Unilever, Bloomon, COOP and KPN, and carries each project from first concept through production to market launch, with one focus: circular design and products that waste less.",
 
   specialist8_name: "Marilise",
   specialist8_skills: ["Circular Design", "Supply Chain Transparency"],
-  specialist8_bio: "PLACEHOLDER: two or three sentences on Marilise's background, the kind of projects Marilise has worked on, and what Marilise brings to a SHIFT team.",
 
   specialist9_name: "Emilie",
   specialist9_skills: ["EPR", "Stakeholder Engagement", "PPWR"],
-  specialist9_bio: "PLACEHOLDER: two or three sentences on Emilie's background, the kind of projects Emilie has worked on, and what Emilie brings to a SHIFT team.",
 
   poolcard1_title: "Curated specialists",
   poolcard1_desc:  "Every freelancer in our network is hand-picked, vetted for real-world experience, not just credentials. We know who we're bringing in, and why they're the right fit for your project.",

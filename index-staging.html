@@ -599,6 +599,13 @@ nav.scrolled .nav-burger span { background: var(--navy); }
   font-family: 'Space Grotesk', sans-serif; font-weight: 700;
   font-size: 26px; letter-spacing: -.02em; color: var(--navy); margin-bottom: 10px;
 }
+.bio-shift {
+  font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 17px;
+  letter-spacing: -.01em; color: var(--sky); margin: -4px 0 14px;
+}
+.bio-shift:empty { display: none; }
+.specialist-card.no-bio { cursor: default; }
+.specialist-card.no-bio .specialist-more { display: none; }
 .bio-body .specialist-tags { justify-content: flex-start; margin-bottom: 16px; }
 .bio-text { font-size: 15px; line-height: 1.65; color: var(--navy); opacity: .85; margin-bottom: 20px; }
 .bio-cta { display: inline-block; font-size: 14px; padding: 10px 20px; }
@@ -1293,6 +1300,7 @@ function checkStagePass(){
     <div class="specialist-photo-ring"><img id="bioPhoto" src="" alt="" class="specialist-photo"></div>
     <div class="bio-body">
       <div class="bio-name" id="bioName"></div>
+      <div class="bio-shift" id="bioShift"></div>
       <div class="specialist-tags" id="bioTags"></div>
       <p class="bio-text" id="bioText"></p>
       <a href="#contact" class="btn-primary bio-cta" id="bioCta" data-content="hero_cta_primary">Work with us</a>
@@ -1346,15 +1354,18 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 (function () {
   const overlay = document.getElementById('bioOverlay');
   let lastCard = null;
+  const keyOf = card => card.querySelector('[data-content$="_name"]').getAttribute('data-content').replace('_name', '');
+  const bioFor = key => (typeof CONTENT !== 'undefined' && CONTENT[key + '_bio']) || '';
   function open(card) {
-    const key = card.querySelector('[data-content$="_name"]').getAttribute('data-content').replace('_name', '');
+    const key = keyOf(card);
     const name = card.querySelector('.specialist-name').textContent;
     const img = card.querySelector('.specialist-photo');
     document.getElementById('bioPhoto').src = img.src;
     document.getElementById('bioPhoto').alt = name;
     document.getElementById('bioName').textContent = name;
     document.getElementById('bioTags').innerHTML = card.querySelector('.specialist-tags').innerHTML;
-    document.getElementById('bioText').textContent = (typeof CONTENT !== 'undefined' && CONTENT[key + '_bio']) || '';
+    document.getElementById('bioText').textContent = bioFor(key);
+    document.getElementById('bioShift').textContent = (typeof CONTENT !== 'undefined' && CONTENT[key + '_shift']) || '';
     overlay.dataset.key = key;
     lastCard = card;
     overlay.classList.add('open');
@@ -1369,6 +1380,8 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
     if (lastCard) lastCard.focus();
   }
   document.querySelectorAll('.specialist-card').forEach(card => {
+    // cards without a written bio stay plain: no hint, no popup
+    if (!bioFor(keyOf(card))) { card.classList.add('no-bio'); return; }
     card.setAttribute('tabindex', '0');
     card.setAttribute('role', 'button');
     card.addEventListener('click', e => {
