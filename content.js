@@ -111,26 +111,31 @@ const CONTENT = {
 
   specialist2_name: "Maarten",
   specialist2_skills: ["Renewable Energy"],
+  specialist2_loc: "Netherlands",
   specialist2_shift: "Transition into power that lasts.",
   specialist2_bio: "Renewable energy advisor with over a decade of international experience across onshore wind, off-grid solar and climate resilience, from Dutch wind policy to global food security initiatives. Maarten turns complex energy transitions into practical solutions, helping organisations implement clean energy systems that last.",
 
   specialist3_name: "Pijke",
   specialist3_skills: ["Circular Design"],
+  specialist3_loc: "Netherlands",
   specialist3_shift: "Complexity into human solutions.",
   specialist3_bio: "Delft-trained industrial and systems designer who turns complex social and sustainability challenges into practical, human-centred solutions. Pijke combines deep qualitative research and systems thinking with tangible product-service design, driving change across energy transition, education and behaviour.",
 
   specialist4_name: "Jordan",
   specialist4_skills: ["Reuse Researcher"],
+  specialist4_loc: "Netherlands",
   specialist4_shift: "Circular ideas into fair practice.",
   specialist4_bio: "Sustainability researcher and transition specialist who makes the shift to a circular, low-carbon economy both practical and fair. Jordan brings expertise in community-led energy transitions, repair culture and circular housing across Europe, helping organisations and communities design systemic solutions that let people thrive within planetary boundaries.",
 
   specialist5_name: "Barend",
   specialist5_skills: ["Circular Design"],
+  specialist5_loc: "Netherlands",
   specialist5_shift: "Engineering into impact.",
   specialist5_bio: "Delft-trained design engineer who bridges human-centred design with smart technical execution. Barend brings an Industrial Design Engineering background from TU Delft and hands-on experience in high-tech systems, circular innovation and parametric automation, turning complex engineering and sustainability challenges into scalable, real-world solutions.",
 
   specialist6_name: "Digna",
   specialist6_skills: ["Human Rights", "CSRD"],
+  specialist6_loc: "Netherlands",
   specialist6_shift: "Compliance into human impact.",
   specialist6_bio: "Anthropologist and ESG consultant who makes corporate sustainability deeply human. Digna brings fieldwork across global communities and deep expertise in European sustainability standards, putting the voices of people on the ground into ESG strategy and reporting, so organisations move beyond compliance to real, root-cause impact.",
 
@@ -142,6 +147,7 @@ const CONTENT = {
 
   specialist8_name: "Marilise",
   specialist8_skills: ["Circular Design", "Supply Chain Transparency"],
+  specialist8_loc: "Netherlands",
   specialist8_shift: "Linear into regenerative.",
   specialist8_bio: "Delft-trained circular concept designer who turns linear product models into regenerative, future-proof solutions. Marilise combines an Industrial Design Engineering background from TU Delft with hands-on experience embedding circularity at Zeeman, bridging creative strategy and practical execution to help large-scale retail and organisations design out waste.",
 
