@@ -96,8 +96,9 @@ Object.assign(CONTENT, {
   specialist_sub: "Een greep uit de 25+ specialisten met wie we werken.",
 
   specialist1_skills: ["Circulariteit", "Hergebruik"],
+  specialist1_loc: "Barcelona, Spanje",
   specialist1_shift: "Van beleid naar praktijk.",
-  specialist1_bio: "Specialist in hergebruik en circulaire economie met 10+ jaar ervaring, van het Environment Department van San Francisco tot consultancy en non-profits. Daniella helpt universiteiten, zorgstelsels en gemeenten om herbruikbaar servies en zero-waste-programma's te ontwerpen en uit te rollen, van beleid tot MiZA/TRUE-certificeringsaudits. Gevestigd in Barcelona, als brug tussen de Amerikaanse en Europese praktijk.",
+  specialist1_bio: "Specialist in hergebruik en circulaire economie met 10+ jaar ervaring, van het Environment Department van San Francisco tot consultancy en non-profits. Daniella helpt universiteiten, zorgstelsels en gemeenten om herbruikbaar servies en zero-waste-programma's te ontwerpen en uit te rollen, van beleid tot MiZA/TRUE-certificeringsaudits, als brug tussen de Amerikaanse en Europese praktijk.",
   specialist2_skills: ["Hernieuwbare energie"],
   specialist2_shift: "Van transitie naar energie die blijft.",
   specialist2_bio: "Adviseur hernieuwbare energie met ruim tien jaar internationale ervaring in onshore wind, off-grid zonne-energie en klimaatbestendigheid, van Nederlands windbeleid tot wereldwijde voedselzekerheidsprojecten. Maarten vertaalt complexe energietransities naar praktische oplossingen en helpt organisaties schone energiesystemen te realiseren die blijven werken.",
@@ -114,6 +115,7 @@ Object.assign(CONTENT, {
   specialist6_shift: "Van compliance naar menselijke impact.",
   specialist6_bio: "Antropoloog en ESG-consultant die bedrijfsduurzaamheid diep menselijk maakt. Digna brengt veldwerk in gemeenschappen wereldwijd en diepgaande kennis van Europese duurzaamheidsstandaarden mee, en brengt de stem van mensen op de werkvloer in ESG-strategie en rapportage, zodat organisaties verder komen dan compliance en echte impact maken bij de oorzaak.",
   specialist7_skills: ["Verpakkingen", "PPWR"],
+  specialist7_loc: "Berlijn, Duitsland",
   specialist7_shift: "Van schets naar schap.",
   specialist7_bio: "Hardware-engineer gespecialiseerd in circulaire en herbruikbare verpakkingssystemen. Casper werkt met merken als REWE, Unilever, Bloomon, COOP en KPN en begeleidt elk project van eerste concept via productie tot marktlancering, met één focus: circulair ontwerp en producten die minder verspillen.",
   specialist8_skills: ["Circulair ontwerp", "Transparantie in de toeleveringsketen"],

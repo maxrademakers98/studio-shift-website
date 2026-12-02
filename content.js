@@ -105,8 +105,9 @@ const CONTENT = {
 
   specialist1_name: "Daniella",
   specialist1_skills: ["Circularity", "Reuse"],
+  specialist1_loc: "Barcelona, Spain",
   specialist1_shift: "Policy into practice.",
-  specialist1_bio: "Reuse and circular economy specialist with 10+ years, from San Francisco's Environment Department to consulting and nonprofits. Daniella helps universities, healthcare systems and municipalities design and roll out reusable foodware and zero waste programmes, from policy to MiZA/TRUE certification audits. Based in Barcelona, bridging US and EU practice.",
+  specialist1_bio: "Reuse and circular economy specialist with 10+ years, from San Francisco's Environment Department to consulting and nonprofits. Daniella helps universities, healthcare systems and municipalities design and roll out reusable foodware and zero waste programmes, from policy to MiZA/TRUE certification audits, bridging US and EU practice.",
 
   specialist2_name: "Maarten",
   specialist2_skills: ["Renewable Energy"],
@@ -135,6 +136,7 @@ const CONTENT = {
 
   specialist7_name: "Casper",
   specialist7_skills: ["Packaging", "PPWR"],
+  specialist7_loc: "Berlin, Germany",
   specialist7_shift: "Sketch into shelf.",
   specialist7_bio: "Hardware engineer specialising in circular and reusable packaging systems. Casper works with brands like REWE, Unilever, Bloomon, COOP and KPN, and carries each project from first concept through production to market launch, with one focus: circular design and products that waste less.",
 

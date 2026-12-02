@@ -599,6 +599,12 @@ nav.scrolled .nav-burger span { background: var(--navy); }
   font-family: 'Space Grotesk', sans-serif; font-weight: 700;
   font-size: 26px; letter-spacing: -.02em; color: var(--navy); margin-bottom: 10px;
 }
+.bio-loc {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--grey);
+  margin: -4px 0 10px;
+}
+.bio-loc:empty { display: none; }
 .bio-shift {
   font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 17px;
   letter-spacing: -.01em; color: var(--sky); margin: -4px 0 14px;
@@ -1300,6 +1306,7 @@ function checkStagePass(){
     <div class="specialist-photo-ring"><img id="bioPhoto" src="" alt="" class="specialist-photo"></div>
     <div class="bio-body">
       <div class="bio-name" id="bioName"></div>
+      <div class="bio-loc" id="bioLoc"></div>
       <div class="bio-shift" id="bioShift"></div>
       <div class="specialist-tags" id="bioTags"></div>
       <p class="bio-text" id="bioText"></p>
@@ -1366,6 +1373,7 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
     document.getElementById('bioName').textContent = name;
     document.getElementById('bioTags').innerHTML = card.querySelector('.specialist-tags').innerHTML;
     document.getElementById('bioText').textContent = bioFor(key);
+    document.getElementById('bioLoc').textContent = (typeof CONTENT !== 'undefined' && CONTENT[key + '_loc']) || '';
     document.getElementById('bioShift').textContent = (typeof CONTENT !== 'undefined' && CONTENT[key + '_shift']) || '';
     overlay.dataset.key = key;
     lastCard = card;
