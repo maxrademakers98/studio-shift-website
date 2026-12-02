@@ -228,7 +228,8 @@
     const out = update();
     const n = Object.keys(out).length;
     if (!n) { flash('Nothing changed yet'); return; }
-    const text = 'Studio SHIFT staging edits (apply to content.js):\n' + JSON.stringify(out, null, 2);
+    const file = document.documentElement.lang === 'nl' ? 'content.nl.js (Dutch)' : 'content.js (English)';
+    const text = 'Studio SHIFT staging edits (apply to ' + file + '):\n' + JSON.stringify(out, null, 2);
     try { await navigator.clipboard.writeText(text); flash('Copied ' + n + (n === 1 ? ' change' : ' changes') + ' to the clipboard'); }
     catch (err) {
       panel.classList.add('open');

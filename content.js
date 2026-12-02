@@ -33,8 +33,8 @@ const CONTENT = {
   dna_item3_desc:  "We don't just strategise, we stay involved until your ambitions become operational reality.",
 
   // ── HERO ──────────────────────────────────────────
-  hero_badge:         "Sustainability Studio",
-  hero_h1:            "Ambition into<span>action</span>",
+  hero_badge:         "Sustainability Studio · Amsterdam",
+  hero_h1:            "Ambition into<span class=\"soft\">action.</span>",
   hero_sub:           "We design and implement sustainability strategies for products, processes and supply chains, without the extensive slide decks. Experienced solution providers, hands-on execution, turning your goals into measurable outcomes.",
   hero_cta_primary:   "Work with us",
   hero_cta_secondary: "What we do",
@@ -167,6 +167,39 @@ const CONTENT = {
   contact_sub:      "Whether you have a clear brief or just a sense of what you want to achieve, we'd love to hear from you.",
   contact_email:    "fabeel@studioshift.eu, roel@studioshift.eu",
   contact_location: "Amsterdam, Netherlands",
+
+
+  // ── INTERFACE TEXT (navigation, buttons, form) ────
+  ui_logo_pre:        "Less talk, more",
+  ui_nav_what:        "What we do",
+  ui_nav_how:         "How we work",
+  ui_nav_team:        "Meet the team",
+  ui_nav_faq:         "FAQ",
+  ui_nav_freelancers: "For freelancers",
+  ui_nav_talk:        "Let's Talk",
+  ui_nav_contact:     "Contact",
+  ui_apply:           "Apply now",
+  ui_menu:            "Menu",
+  ui_close:           "Close",
+  ui_how_eyebrow:     "How we work",
+  ui_read_bio:        "Read bio",
+  ui_label_email:     "Email",
+  ui_label_based:     "Based in",
+  ui_form_first:      "First name",
+  ui_form_last:       "Last name",
+  ui_form_email:      "Email",
+  ui_form_org:        "Organisation",
+  ui_form_message:    "Message",
+  ui_form_send:       "Send message",
+  ui_form_success:    "✓ Opening your mail client — send the email to reach us.",
+  ui_ph_first:        "Jan",
+  ui_ph_last:         "de Vries",
+  ui_ph_email:        "jan@company.com",
+  ui_ph_org:          "Your company",
+  ui_ph_message:      "Tell us about your project…",
+  ui_mail_subject:    "Enquiry from ",
+  ui_mail_name:       "Name: ",
+  ui_mail_org:        "Org: ",
 
   // ── FOOTER ────────────────────────────────────────
   footer_copy: "© 2026 Studio SHIFT · Amsterdam · KVK 42225087",
@@ -314,7 +347,7 @@ const CONTENT = {
 };
 
 // ─── Injector — do not edit below this line ────────
-(function injectContent() {
+function injectContent() {
   // Plain text / HTML elements
   document.querySelectorAll('[data-content]').forEach(el => {
     const key = el.getAttribute('data-content');
@@ -324,6 +357,12 @@ const CONTENT = {
     } else {
       el.innerHTML = CONTENT[key];
     }
+  });
+
+  // Attributes, e.g. data-attr="placeholder=ui_ph_email"
+  document.querySelectorAll('[data-attr]').forEach(el => {
+    const [name, key] = el.getAttribute('data-attr').split('=');
+    if (CONTENT[key] !== undefined) el.setAttribute(name, CONTENT[key]);
   });
 
   // Chip arrays (with optional sub-group labels)
@@ -364,4 +403,6 @@ const CONTENT = {
     const html = items.map(t => `<span class="ticker-item">${t}</span>`).join('');
     el.innerHTML = html + html;
   });
-})();
+}
+// Dutch pages (<html lang="nl">) load content.nl.js, which merges its text and runs this itself.
+if (document.documentElement.lang !== 'nl') injectContent();
