@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE = "https://studioshift.eu"
-HOLD_BIOS = True   # keep the specialist bio popups off the live pages until real bios exist
+HOLD_BIOS = False  # bios are real now; set True to hide the bio popups on live pages again
 
 
 # ── 1. read content files ───────────────────────────────
@@ -348,25 +348,43 @@ def sitemap():
             + "\n".join(rows) + "\n</urlset>\n")
 
 
+# ── cache busting: browsers keep an old content.js, so tie its URL to its contents ──
+import hashlib
+_ASSET_RE = re.compile(r'(src="/?content(?:\.nl)?\.js)(?:\?v=[0-9a-f]+)?"')
+
+def asset_version():
+    h = hashlib.md5()
+    for f in ("content.js", "content.nl.js"):
+        h.update((ROOT / f).read_bytes())
+    return h.hexdigest()[:8]
+
+def strip_versions(page):
+    return _ASSET_RE.sub(r'\1"', page)
+
+def add_versions(page):
+    v = asset_version()
+    return _ASSET_RE.sub(lambda m: f'{m.group(1)}?v={v}"', page)
+
+
 # ── main ────────────────────────────────────────────────
 if __name__ == "__main__":
     publish = "--publish" in sys.argv
     (ROOT / "nl").mkdir(exist_ok=True)
     CONTENT_BY_LANG = {l: load_content(l) for l in ("en", "nl")}
     for kind in ("index", "freelancers"):
-        template = (ROOT / OUT_STAGING[kind]["en"]).read_text()
+        template = strip_versions((ROOT / OUT_STAGING[kind]["en"]).read_text())
         for lang in ("en", "nl"):
             C = CONTENT_BY_LANG[lang]
             page = template if lang == "en" else to_nl(template)
             page = bake(page, C)
             page = apply_seo(page, kind, lang, C, staging=True)
             page = stagify(lang_switch(page, kind, lang, staging=True))
-            (ROOT / OUT_STAGING[kind][lang]).write_text(page)
+            (ROOT / OUT_STAGING[kind][lang]).write_text(add_versions(page))
             if publish:
                 live = make_live(page)
                 live = apply_seo(live, kind, lang, C, staging=False)
                 live = unstagify(lang_switch(live, kind, lang, staging=False))
-                (ROOT / OUT_LIVE[kind][lang]).write_text(live)
+                (ROOT / OUT_LIVE[kind][lang]).write_text(add_versions(live))
     if publish:   # these list the Dutch URLs, so they only change when the Dutch pages go live
         (ROOT / "llms.txt").write_text(llms(CONTENT_BY_LANG["en"], "en"))
         (ROOT / "nl" / "llms.txt").write_text(llms(CONTENT_BY_LANG["nl"], "nl"))
