@@ -116,7 +116,7 @@ const CONTENT = {
   specialist3_name: "Pijke",
   specialist3_skills: ["Circular Design"],
   specialist3_shift: "Complexity into human solutions.",
-  specialist3_bio: "Delft-trained industrial and systems designer (Integrated Product Design, TU Delft) who turns complex social and sustainability challenges into practical, human-centred solutions. Pijke combines deep qualitative research and systems thinking with tangible product-service design, driving change across energy transition, education and behaviour.",
+  specialist3_bio: "Delft-trained industrial and systems designer who turns complex social and sustainability challenges into practical, human-centred solutions. Pijke combines deep qualitative research and systems thinking with tangible product-service design, driving change across energy transition, education and behaviour.",
 
   specialist4_name: "Jordan",
   specialist4_skills: ["Reuse Researcher"],
