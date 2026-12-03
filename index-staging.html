@@ -98,10 +98,8 @@ nav.scrolled {
   transition: color .3s;
 }
 .logo-mark { flex-shrink: 0; display: block; }
-nav .logo { opacity: 0; pointer-events: none; transition: opacity .3s, color .3s; }
-nav.scrolled .logo { opacity: 1; pointer-events: auto; }
 .logo span { font-style: italic; }
-.logo span { color: rgba(255,255,255,.4); }
+.logo span { color: var(--sky); }
 .logo .logo-pre, nav.scrolled .logo .logo-pre { font-style: normal; color: inherit; }
 nav.scrolled .logo { color: var(--navy); }
 nav.scrolled .logo span { color: var(--sky); }
@@ -202,16 +200,10 @@ nav.scrolled .nav-burger span { background: var(--navy); }
 .hero-eyebrow-dot { width: 5px; height: 5px; background: var(--green); border-radius: 50%; animation: pulse 2.5s ease-in-out infinite; }
 @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.65)} }
 .hero-logo { display: block; width: clamp(180px, 29vh, 270px); height: auto; filter: drop-shadow(0 18px 50px rgba(0,0,0,.28)); }
-.hero-payoff {
-  font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-  font-size: clamp(22px, 3.4vh, 32px); line-height: 1; letter-spacing: -.03em;
-  color: #fff; margin-top: clamp(14px, 2vh, 22px);
-}
-.hero-payoff em { font-style: normal; color: var(--sky); }
 .hero-stack h1 {
   font-family: 'Space Grotesk', sans-serif; font-weight: 700;
   font-size: clamp(32px, min(7vh, 9.4vw), 64px); line-height: 1; letter-spacing: -.035em;
-  color: #fff; margin-top: clamp(28px, 5vh, 52px); margin-bottom: clamp(12px, 2vh, 20px);
+  color: #fff; margin-top: clamp(24px, 4.5vh, 48px); margin-bottom: clamp(12px, 2vh, 20px);
 }
 .hero-stack h1 .soft { color: rgba(255,255,255,.5); font-weight: 300; display: inline; margin-left: .22em; }
 .hero-sub {
@@ -807,7 +799,8 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
 @media (max-width: 640px) {
   .hero { padding-left: 20px; padding-right: 20px; }
   .hero-eyebrow { font-size: 10px; letter-spacing: .16em; }
-  nav .logo > span { display: none; } /* phones: mark only, the hero already carries the pay-off */
+  .logo { font-size: 14px; white-space: nowrap; gap: 8px; }
+  .logo-mark { width: 44px; height: 44px; }
   .hero-stack h1 .soft { display: block; margin-left: 0; }
   .hero-strip { flex-direction: column; align-items: flex-start; width: fit-content; }
   .process { padding: 64px 20px; }
@@ -913,8 +906,7 @@ function checkStagePass(){
       <text x="50" y="47" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="17" fill="#fff" letter-spacing="-0.5">STUDIO</text>
       <text x="50" y="68" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-style="italic" font-size="19" fill="#fff" letter-spacing="-0.5">SHIFT</text>
     </svg>
-    <p class="hero-payoff" data-content="dna_h2">Less talk, more <em>SHIFT</em></p>
-    <h1 data-content="hero_h1">Ambition into<span class="soft">action.</span></h1>
+    <h1 data-content="hero_title">Ambition into<span class="soft">action</span></h1>
     <p class="hero-sub" data-content="hero_sub_short">We turn sustainability strategy into working products, processes and supply chains, without the slide decks.</p>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary" data-content="hero_cta_primary">Work with us</a>
@@ -1257,7 +1249,7 @@ function checkStagePass(){
   </div>
 </div>
 
-<script src="content.js?v=ebce4aba"></script>
+<script src="content.js?v=2c179a39"></script>
 <script>
 // Scroll progress
 const prog = document.getElementById('scrollProgress');
