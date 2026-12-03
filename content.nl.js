@@ -32,7 +32,7 @@ Object.assign(CONTENT, {
   // ── HERO ──────────────────────────────────────────
   hero_badge:         "Duurzaamheidsstudio · Amsterdam",
   hero_h1:            "Van ambitie<span class=\"soft\">naar actie.</span>",
-  hero_sub:           "We ontwerpen en implementeren duurzaamheidsstrategieën voor producten, processen en toeleveringsketens, zonder eindeloze presentaties. Ervaren oplossers, hands-on uitvoering, en jouw doelen omgezet in meetbare resultaten.",
+  hero_sub:           "We ontwerpen en implementeren duurzaamheidsstrategieën voor producten, processen en toeleveringsketens. Hands-on, zonder eindeloze presentaties en gericht op meetbare resultaten.",
   hero_cta_primary:   "Werk met ons samen",
   hero_cta_secondary: "Wat we doen",
 
