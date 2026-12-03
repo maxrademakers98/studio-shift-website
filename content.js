@@ -44,7 +44,7 @@ const CONTENT = {
   // ── WHAT WE DO (Approach) ─────────────────────────
   approach_eyebrow:   "What we offer",
   approach_heading:   "What we do",
-  approach_sub:       "In-depth expertise across six core sustainability topics — from strategy setting and stakeholder engagement to climate action, supply chain, product transformation and reporting. The same disciplined approach to governance, ownership and ways of working is embedded into every topic, so change sticks.",
+  approach_sub:       "In-depth expertise across six core sustainability topics, from strategy setting and stakeholder engagement to climate action, supply chain, product transformation and reporting. The same disciplined approach to governance, ownership and ways of working is embedded into every topic, so change sticks.",
 
   step1_title: "Strategy Setting",
   step1_desc:  "We help (re-)design your sustainability strategy based on your value creation model, incorporating stakeholder interests and legal requirements. The result is an actionable program that aligns with your business strategy.",

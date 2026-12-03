@@ -279,19 +279,18 @@ nav.scrolled .nav-burger span { background: var(--navy); }
   overflow: hidden;
 }
 .process-header {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  gap: 80px; margin-bottom: 80px;
+  display: flex; flex-direction: column; align-items: flex-start;
+  gap: 24px; margin-bottom: 72px;
 }
 .process-header h2 {
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700; font-size: clamp(36px, 4vw, 56px);
   letter-spacing: -.03em; line-height: 1.02;
-  color: var(--navy); max-width: 360px; text-align: right; flex-shrink: 0;
+  color: var(--navy); text-align: left;
 }
 .process-header-sub {
   font-size: 14px; line-height: 1.85;
-  color: var(--grey); max-width: none;
-  padding-bottom: 4px; flex: 1;
+  color: var(--grey); max-width: 760px;
 }
 
 .process-header-toggle {
@@ -776,7 +775,7 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
   .nav-burger { display: flex; }
   .hero { padding: 96px 28px 40px; }
   .process { padding: 80px 28px; }
-  .process-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .process-header { gap: 16px; }
   .process-step { grid-template-columns: 56px 1fr; grid-template-rows: auto auto; }
   .step-chips { grid-column: 2; }
   .manifesto { grid-template-columns: 1fr; gap: 48px; padding-left: 28px; padding-right: 28px; }
@@ -922,8 +921,8 @@ function checkStagePass(){
 <!-- PROCESS -->
 <section class="process" id="process">
   <div class="process-header reveal" id="processHeader">
-    <p class="process-header-sub" data-content="approach_sub">In-depth expertise across six core sustainability topics — from strategy setting and stakeholder engagement to climate action, supply chain, product transformation and reporting. The same disciplined approach to governance, ownership and ways of working is embedded into every topic, so change sticks.</p>
     <h2 data-content="approach_heading">What we do</h2>
+    <p class="process-header-sub" data-content="approach_sub">In-depth expertise across six core sustainability topics, from strategy setting and stakeholder engagement to climate action, supply chain, product transformation and reporting. The same disciplined approach to governance, ownership and ways of working is embedded into every topic, so change sticks.</p>
   </div>
   <div class="process-steps">
     <div class="process-step reveal">
@@ -1237,7 +1236,7 @@ function checkStagePass(){
   </div>
 </div>
 
-<script src="content.js?v=2c179a39"></script>
+<script src="content.js?v=a221d9d4"></script>
 <script>
 // Scroll progress
 const prog = document.getElementById('scrollProgress');
