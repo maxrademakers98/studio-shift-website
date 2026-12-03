@@ -232,6 +232,10 @@ def seo_block(kind, lang, C, staging):
         f"<title>{e(title)}</title>",
         f'<meta name="description" content="{e(desc)}">',
         f'<link rel="canonical" href="{url}">',
+        '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
+        '<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">',
+        '<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">',
+        '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
     ]
     if staging or DUTCH_LIVE:
         lines += [
