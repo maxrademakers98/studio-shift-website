@@ -35,7 +35,8 @@ const CONTENT = {
   // ── HERO ──────────────────────────────────────────
   hero_badge:         "Sustainability Studio · Amsterdam",
   hero_h1:            "Ambition into<span class=\"soft\">action.</span>",
-  hero_sub:           "We design and implement sustainability strategies for products, processes and supply chains. Hands-on, without the slide decks, and built around measurable outcomes.",
+  hero_sub:           "We design and implement sustainability strategies for products, processes and supply chains, without the extensive slide decks. Experienced solution providers, hands-on execution, turning your goals into measurable outcomes.",
+  hero_sub_short:     "We design and implement sustainability strategies for products, processes and supply chains. Hands-on, without the slide decks, and built around measurable outcomes.",
   hero_cta_primary:   "Work with us",
   hero_cta_secondary: "What we do",
 
