@@ -159,6 +159,12 @@ const CONTENT = {
   specialist9_shift: "Plastic pollution into systemic change.",
   specialist9_bio: "Circular economy and marine conservation strategist with a decade of global experience driving systemic change. Emilie works across policy, research and collective action, from national plastic action plans for Cambodia and Panama with the World Economic Forum to plastic and packaging strategies for global food and eyewear brands.",
 
+  specialist10_name: "Floris",
+  specialist10_skills: ["Circular Design", "Rapid Prototyping", "Material Research"],
+  specialist10_loc: "Netherlands",
+  specialist10_shift: "Idea into prototype.",
+  specialist10_bio: "Delft-trained design engineer who brings ideas to life through hands-on experimentation. Floris has worked with design studios and startups across sustainable agriculture, energy technology and circular product development. Floris combines rapid prototyping, material research and smart electronics to turn early concepts into functional products.",
+
   poolcard1_title: "Curated specialists",
   poolcard1_desc:  "Every freelancer in our network is hand-picked, vetted for real-world experience, not just credentials. We know who we're bringing in, and why they're the right fit for your project.",
 

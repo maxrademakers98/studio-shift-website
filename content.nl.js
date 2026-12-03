@@ -133,6 +133,10 @@ Object.assign(CONTENT, {
   specialist9_loc: "Bologna, Italië",
   specialist9_shift: "Van plasticvervuiling naar systeemverandering.",
   specialist9_bio: "Strateeg circulaire economie en mariene natuurbescherming met tien jaar wereldwijde ervaring in het aanjagen van systeemverandering. Emilie werkt op het snijvlak van beleid, onderzoek en collectieve actie, van nationale plasticactieplannen voor Cambodja en Panama met het World Economic Forum tot plastic- en verpakkingsstrategieën voor internationale food- en brillenmerken.",
+  specialist10_skills: ["Circulair ontwerp", "Rapid prototyping", "Materiaalonderzoek"],
+  specialist10_loc: "Nederland",
+  specialist10_shift: "Van idee naar prototype.",
+  specialist10_bio: "Design engineer opgeleid in Delft die ideeën tot leven brengt door hands-on te experimenteren. Floris werkte met designstudio's en startups in duurzame landbouw, energietechnologie en circulaire productontwikkeling. Floris combineert snelle prototyping, materiaalonderzoek en slimme elektronica om vroege concepten om te zetten in werkende producten.",
 
   poolcard1_title: "Zorgvuldig geselecteerde specialisten",
   poolcard1_desc:  "Elke freelancer in ons netwerk is persoonlijk geselecteerd, op praktijkervaring en niet alleen op diploma's. We weten wie we erbij halen en waarom die persoon past bij jouw project.",
