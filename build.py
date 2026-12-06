@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SITE = "https://studioshift.eu"
-DUTCH_LIVE = False  # flip to True to publish the Dutch pages, the EN/NL switch, hreflang, nl/llms.txt and sitemap alternates
+DUTCH_LIVE = True  # flip to True to publish the Dutch pages, the EN/NL switch, hreflang, nl/llms.txt and sitemap alternates
 HOLD_BIOS = False  # bios are real now; set True to hide the bio popups on live pages again
 
 

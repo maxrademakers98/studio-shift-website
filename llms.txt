@@ -46,6 +46,7 @@ Light, but clear: a named owner at management level, decision rights, a few KPIs
 
 - [Home](https://studioshift.eu/): services, team, specialists, FAQ, contact
 - [For freelancers](https://studioshift.eu/freelancers.html): how specialists join the network
+- [Dutch version](https://studioshift.eu/nl/)
 
 ## Contact
 
