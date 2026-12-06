@@ -150,7 +150,10 @@ Object.assign(CONTENT, {
   // ── REFERENTIES (quotes blijven in het origineel) ─
   testimonials_eyebrow: "Wat klanten zeggen",
   testimonials_h2:      "Een partner die levert",
-  testimonials_intro:   "We mochten werken met geweldige mensen bij uiteenlopende organisaties. Dit is wat een paar van hen zeggen (de quotes staan in het origineel).",
+  testimonials_intro:   "We mochten werken met geweldige mensen bij uiteenlopende organisaties. Dit is wat een paar van hen zeggen.",
+  testimonial1_quote:   "Roel bleek niet alleen een betrouwbare specialist op de meeste ESG-onderwerpen, hij heeft ons ook echt geholpen om duurzaamheid vanaf de basis op te bouwen en stevig te verankeren in onze organisatie. Ik beveel Roel en zijn nieuwe bedrijf van harte aan. Vooral aan organisaties die op zoek zijn naar de juiste manier om duurzaamheid de komende jaren effectief te organiseren.",
+  testimonial1_role:    "CEO, DSG",
+  testimonial2_quote:   "Tijdens vier jaar samenwerking aan duurzaamheid bij HEMA bracht Fabeel steeds zowel diepgaande expertise als echte creativiteit mee. Hij heeft een talent om ambitieuze duurzaamheidsdoelen haalbaar te maken. Ik twijfel er niet aan dat Studio SHIFT dat ook voor haar klanten zal doen.",
   testimonial2_role:    "Voormalig Head of Sustainability, HEMA",
 
   // ── CONTACT ───────────────────────────────────────
