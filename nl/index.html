@@ -667,6 +667,9 @@ nav .lang-switch a:hover { opacity: 1; }
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 600; font-size: 17px; color: var(--navy);
 }
+.cdetail-val a, .apply-detail-val a, .team-tag a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .2s, color .2s; }
+.cdetail-val a:hover, .apply-detail-val a:hover, .team-tag a:hover { border-bottom-color: currentColor; }
+.cdetail-val a:hover { color: var(--sky); }
 /* Form */
 .form-label {
   display: block;
@@ -1004,7 +1007,7 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
         </div>
         <div class="team-role" data-content="team1_role">Senior duurzaamheidsstrateeg · Amsterdam</div>
         <p class="team-bio" data-content="team1_bio">Fabeel is een duurzaamheidsexpert met 15 jaar ervaring bij zowel ngo's als in de retail, en weet ambitie om te zetten in impact voor producten en toeleveringsketens. Hij heeft een bewezen staat van dienst bij:<B>Action - Consumentenproducten, HEMA - Consumentenproducten, Lidl - Foodretail & Fairtrade Foundation - ngo</b><br><br> Hij leidde duurzaamheidsteams van strategie tot uitvoering, onder meer op het gebied van transparantie in de toeleveringsketen en sociale risico's, de ontwikkeling van beleid voor duurzame materiaalinkoop en verpakkingen, en heeft ervaring met circulaire businessmodellen en klimaatprogramma's. Hij combineert strategie met hands-on uitvoering om duurzaamheid commercieel haalbaar en schaalbaar te maken.</p>
-        <div class="team-tags" data-tags="team1_tags"><span class="team-tag">Fabeel@studioshift.eu</span></div>
+        <div class="team-tags" data-tags="team1_tags"><span class="team-tag"><a href="mailto:fabeel@studioshift.eu">Fabeel@studioshift.eu</a></span></div>
       </div>
     </div>
     <div class="team-card reveal">
@@ -1018,7 +1021,7 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
         </div>
         <div class="team-role" data-content="team2_role">Senior duurzaamheidsstrateeg · Haarlem</div>
         <p class="team-bio" data-content="team2_bio">Roel is een duurzaamheidsprofessional met ervaring in zowel B2B- als B2C-sectoren. Hij werkt in internationale waardeketens aan meetbare ecologische en sociale impact. Zijn ervaring omvat:<b>G-Star RAW – Textiel & mode, HEMA – Consumentenproducten & DSG – Bouwmaterialen.</b><br><br> Hij is gespecialiseerd in het ontwikkelen en implementeren van ESG-strategieën, waaronder de uitwisseling van duurzaamheidsdata in de keten, om betere beslissingen over producten en productie mogelijk te maken. Zijn werk omvat sociale compliance en mensenrechten, milieuduurzaamheid, broeikasgasberekeningen, B Corp-certificering en stakeholderbetrokkenheid.</p>
-        <div class="team-tags" data-tags="team2_tags"><span class="team-tag">Roel@studioshift.eu</span></div>
+        <div class="team-tags" data-tags="team2_tags"><span class="team-tag"><a href="mailto:roel@studioshift.eu">Roel@studioshift.eu</a></span></div>
       </div>
     </div>
   </div>
@@ -1145,7 +1148,7 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
       <p data-content="contact_sub">Of je nu een duidelijke opdracht hebt of alleen een idee van wat je wilt bereiken: we horen graag van je.</p>
       <div class="cdetail">
         <div class="cdetail-label" data-content="ui_label_email">E-mail</div>
-        <div class="cdetail-val" data-content="contact_email">fabeel@studioshift.eu, roel@studioshift.eu</div>
+        <div class="cdetail-val" data-content="contact_email"><a href="mailto:fabeel@studioshift.eu">fabeel@studioshift.eu</a>, <a href="mailto:roel@studioshift.eu">roel@studioshift.eu</a></div>
       </div>
       <div class="cdetail">
         <div class="cdetail-label" data-content="ui_label_based">Gevestigd in</div>
@@ -1211,8 +1214,8 @@ footer p { font-size: 11px; color: rgba(255,255,255,.4); font-family: 'IBM Plex 
   </div>
 </div>
 
-<script src="/content.js?v=9f5cafa6"></script>
-<script src="/content.nl.js?v=9f5cafa6"></script>
+<script src="/content.js?v=ea4dab85"></script>
+<script src="/content.nl.js?v=ea4dab85"></script>
 <script>
 // Scroll progress
 const prog = document.getElementById('scrollProgress');

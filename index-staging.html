@@ -668,6 +668,9 @@ nav .lang-switch a:hover { opacity: 1; }
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 600; font-size: 17px; color: var(--navy);
 }
+.cdetail-val a, .apply-detail-val a, .team-tag a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .2s, color .2s; }
+.cdetail-val a:hover, .apply-detail-val a:hover, .team-tag a:hover { border-bottom-color: currentColor; }
+.cdetail-val a:hover { color: var(--sky); }
 /* Form */
 .form-label {
   display: block;
@@ -1035,7 +1038,7 @@ function checkStagePass(){
         </div>
         <div class="team-role" data-content="team1_role">Senior Sustainability Strategist · Amsterdam</div>
         <p class="team-bio" data-content="team1_bio">Fabeel is a sustainability expert with 15 years of experience at both NGO's and retail, he can turn ambition into impact across products and supply chains. He has a proven track record at:<B>Action - Consumer goods, HEMA - Consumer goods, Lidl - Food retail & Fairtrade Foundation - NGO</b><br><br> He has lead sustainabilty teams from strategy to execution. Including work on supply chain transparency and social risk, development of sustainable material sourcing and packaging policies, has experience with circular business models and climate programs. He combines strategy with hands-on execution to make sustainability commercially viable and scalable.</p>
-        <div class="team-tags" data-tags="team1_tags"><span class="team-tag">Fabeel@studioshift.eu</span></div>
+        <div class="team-tags" data-tags="team1_tags"><span class="team-tag"><a href="mailto:fabeel@studioshift.eu">Fabeel@studioshift.eu</a></span></div>
       </div>
     </div>
     <div class="team-card reveal">
@@ -1049,7 +1052,7 @@ function checkStagePass(){
         </div>
         <div class="team-role" data-content="team2_role">Senior Sustainability Strategist · Haarlem</div>
         <p class="team-bio" data-content="team2_bio">Roel is a sustainability professional with experience across B2B and B2C sectors, working in international value chains to drive measurable environmental and social impact. Experience includes:<b>G-Star RAW – Textiles & fashion, HEMA – Consumer goods & DSG – Construction materials.</b><br><br> He specialises in developing and implementing ESG strategies, including sustainability data exchange across supply chains to enable better decision-making in products and production. His work spans social compliance and human rights, environmental sustainability, GHG footprinting, B Corp certification and stakeholder engagement.</p>
-        <div class="team-tags" data-tags="team2_tags"><span class="team-tag">Roel@studioshift.eu</span></div>
+        <div class="team-tags" data-tags="team2_tags"><span class="team-tag"><a href="mailto:roel@studioshift.eu">Roel@studioshift.eu</a></span></div>
       </div>
     </div>
   </div>
@@ -1176,7 +1179,7 @@ function checkStagePass(){
       <p data-content="contact_sub">Whether you have a clear brief or just a sense of what you want to achieve, we'd love to hear from you.</p>
       <div class="cdetail">
         <div class="cdetail-label" data-content="ui_label_email">Email</div>
-        <div class="cdetail-val" data-content="contact_email">fabeel@studioshift.eu, roel@studioshift.eu</div>
+        <div class="cdetail-val" data-content="contact_email"><a href="mailto:fabeel@studioshift.eu">fabeel@studioshift.eu</a>, <a href="mailto:roel@studioshift.eu">roel@studioshift.eu</a></div>
       </div>
       <div class="cdetail">
         <div class="cdetail-label" data-content="ui_label_based">Based in</div>
@@ -1242,7 +1245,7 @@ function checkStagePass(){
   </div>
 </div>
 
-<script src="content.js?v=9f5cafa6"></script>
+<script src="content.js?v=ea4dab85"></script>
 <script>
 // Scroll progress
 const prog = document.getElementById('scrollProgress');
