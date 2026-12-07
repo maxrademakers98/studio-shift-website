@@ -182,7 +182,7 @@ Object.assign(CONTENT, {
   ui_form_email:      "E-mail",
   ui_form_org:        "Organisatie",
   ui_form_message:    "Bericht",
-  ui_form_send:       "Boek een gratis intake van 30 min",
+  ui_form_send:       "Boek een gratis intake",
   ui_form_success:    "✓ Je mailprogramma wordt geopend, verstuur de e-mail om ons te bereiken.",
   ui_ph_first:        "Jan",
   ui_ph_last:         "de Vries",

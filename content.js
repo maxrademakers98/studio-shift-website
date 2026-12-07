@@ -216,7 +216,7 @@ const CONTENT = {
   ui_form_email:      "Email",
   ui_form_org:        "Organisation",
   ui_form_message:    "Message",
-  ui_form_send:       "Book a free 30 min intake",
+  ui_form_send:       "Book a free intake",
   ui_form_success:    "✓ Opening your mail client — send the email to reach us.",
   ui_ph_first:        "Jan",
   ui_ph_last:         "de Vries",
