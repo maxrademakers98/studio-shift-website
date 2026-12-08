@@ -46,7 +46,7 @@ const CONTENT = {
   approach_heading:   "What we do",
   approach_sub:       "In-depth expertise across six core sustainability topics, from strategy setting and stakeholder engagement to climate action, supply chain, product transformation and reporting. The same disciplined approach to governance, ownership and ways of working is embedded into every topic, so change sticks.",
 
-  step1_title: "Strategy Setting",
+  step1_title: "Sustainability Strategy",
   step1_desc:  "We help (re-)design your sustainability strategy based on your value creation model, incorporating stakeholder interests and legal requirements. The result is an actionable program that aligns with your business strategy.",
   step1_chips: ["Double Materiality Assessment", "Baselining & Benchmarking", "Target Setting", "Governance"],
 
@@ -272,7 +272,7 @@ const CONTENT = {
       {
           "cat": "offering",
           "q": "What is your core offering?",
-          "a": "Six topics: <strong>Strategy Setting</strong>, <strong>Stakeholder Engagement</strong>, <strong>Climate Action</strong>, <strong>Supply Chain</strong>, <strong>Product Transformation</strong> and <strong>Data &amp; Reporting</strong>. See <a href=\"#process\">What we do</a> for details."
+          "a": "Six topics: <strong>Sustainability Strategy</strong>, <strong>Stakeholder Engagement</strong>, <strong>Climate Action</strong>, <strong>Supply Chain</strong>, <strong>Product Transformation</strong> and <strong>Data &amp; Reporting</strong>. See <a href=\"#process\">What we do</a> for details."
       },
       {
           "cat": "offering",

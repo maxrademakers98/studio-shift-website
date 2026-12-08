@@ -43,7 +43,7 @@ Object.assign(CONTENT, {
   approach_heading:   "Wat we doen",
   approach_sub:       "Diepgaande expertise op zes kernthema's van duurzaamheid, van strategiebepaling en stakeholderbetrokkenheid tot klimaatactie, toeleveringsketen, producttransformatie en rapportage. Dezelfde gedisciplineerde aanpak voor governance, eigenaarschap en manier van werken zit in elk thema ingebouwd, zodat verandering blijft hangen.",
 
-  step1_title: "Strategiebepaling",
+  step1_title: "Duurzaamheidsstrategie",
   step1_desc:  "We helpen je duurzaamheidsstrategie (opnieuw) vorm te geven, op basis van je waardecreatiemodel en met oog voor de belangen van stakeholders en wettelijke eisen. Het resultaat is een uitvoerbaar programma dat aansluit op je bedrijfsstrategie.",
   step1_chips: ["Dubbele materialiteitsanalyse", "Nulmeting & benchmarking", "Doelen stellen", "Governance"],
 
@@ -223,7 +223,7 @@ Object.assign(CONTENT, {
       {
           "cat": "offering",
           "q": "Wat is jullie kernaanbod?",
-          "a": "Zes thema's: <strong>Strategiebepaling</strong>, <strong>Stakeholderbetrokkenheid</strong>, <strong>Klimaatactie</strong>, <strong>Toeleveringsketen</strong>, <strong>Producttransformatie</strong> en <strong>Data &amp; rapportage</strong>. Zie <a href=\"#process\">Wat we doen</a> voor de details."
+          "a": "Zes thema's: <strong>Duurzaamheidsstrategie</strong>, <strong>Stakeholderbetrokkenheid</strong>, <strong>Klimaatactie</strong>, <strong>Toeleveringsketen</strong>, <strong>Producttransformatie</strong> en <strong>Data &amp; rapportage</strong>. Zie <a href=\"#process\">Wat we doen</a> voor de details."
       },
       {
           "cat": "offering",
